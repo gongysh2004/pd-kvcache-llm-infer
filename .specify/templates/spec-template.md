@@ -5,6 +5,8 @@
 **Status**: Draft  
 **Input**: User description: "$ARGUMENTS"
 
+**Constitution**: Non-functional expectations (code quality, testing depth, UX consistency, performance) MUST follow `.specify/memory/constitution.md`. Call out any feature-specific budgets, accessibility needs, or testing exemptions explicitly in Requirements or Success Criteria.
+
 ## User Scenarios & Testing *(mandatory)*
 
 <!--

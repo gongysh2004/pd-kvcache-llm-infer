@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Verify alignment with `.specify/memory/constitution.md` (authoritative). Checklist:
+
+- **Code Quality**: Change scope is justified; conventions and static-analysis gates are respected; complexity is explained when non-obvious.
+- **Testing Standards**: Test levels (unit / integration / E2E or contract) are identified; traceability from requirements to tests or documented manual procedures; defect fixes include regression tests when feasible.
+- **UX Consistency**: User-facing behavior matches established patterns and vocabulary; accessibility baseline stated for UIs; feedback for long-running work is addressed.
+- **Performance Requirements**: Latency, throughput, memory, or other budgets are stated numerically where relevant; measurement or profiling plan exists for hot paths; trade-offs recorded if budgets conflict with simplicity.
+- **Technical Decision Framework**: Conflicts with the constitution are not silent—use Complexity Tracking below if waivers are required; significant architectural choices summarized (ADR or plan section).
+
+*If any gate fails, revise the spec or design before proceeding; do not waive constitution rules without documented approval in Complexity Tracking.*
 
 ## Project Structure
 
