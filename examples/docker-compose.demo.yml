@@ -1,0 +1,47 @@
+# T033: illustrative multi-process layout (adjust MODEL_PATH / volumes).
+# LMCache standalone is optional; KV uses shared volume at /kv.
+services:
+  gateway:
+    image: python:3.13-slim
+    working_dir: /app
+    volumes:
+      - ../:/app
+      - kvdata:/kv
+    environment:
+      MODEL_PATH: /models/Qwen3-4B
+      KV_STORAGE_DIR: /kv
+      GATEWAY_PORT: "8000"
+      PREFILL_URL: http://prefill:8001
+      DECODE_URL: http://decode:8002
+    ports:
+      - "8000:8000"
+    command: ["sh", "-c", "pip install -e '.[dev]' && uvicorn testvllm.main:app --host 0.0.0.0 --port 8000"]
+
+  prefill:
+    image: python:3.13-slim
+    working_dir: /app
+    volumes:
+      - ../:/app
+      - kvdata:/kv
+    environment:
+      MODEL_PATH: /models/Qwen3-4B
+      KV_STORAGE_DIR: /kv
+    ports:
+      - "8001:8001"
+    command: ["sh", "-c", "pip install -e '.[dev]' && uvicorn testvllm.workers.prefill_service:create_prefill_app --factory --host 0.0.0.0 --port 8001"]
+
+  decode:
+    image: python:3.13-slim
+    working_dir: /app
+    volumes:
+      - ../:/app
+      - kvdata:/kv
+    environment:
+      MODEL_PATH: /models/Qwen3-4B
+      KV_STORAGE_DIR: /kv
+    ports:
+      - "8002:8002"
+    command: ["sh", "-c", "pip install -e '.[dev]' && uvicorn testvllm.workers.decode_service:create_decode_app --factory --host 0.0.0.0 --port 8002"]
+
+volumes:
+  kvdata: {}

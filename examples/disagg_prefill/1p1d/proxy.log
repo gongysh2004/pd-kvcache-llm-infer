@@ -1,0 +1,170 @@
+INFO:     Started server process [2311016]
+INFO:     Waiting for application startup.
+[32;20m[2026-04-02 11:15:46,306] LMCache INFO:[0m ZMQ proxy server started on localhost:7500 [3m(disagg_proxy_server.py:242:__main__)[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://localhost:9100 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51074 - "GET / HTTP/1.1" 404 Not Found
+=============================== 
+Num requests: 1
+Prefill node TTFT stats:
+ - Average (ms): 413.62881660461426
+ - Median (ms): 413.62881660461426
+ - 99th Percentile (ms): 413.62881660461426
+ ===============================
+INFO:     127.0.0.1:45246 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46798 - "GET /metrics HTTP/1.1" 404 Not Found
+=============================== 
+Num requests: 2
+Prefill node TTFT stats:
+ - Average (ms): 571.9431638717651
+ - Median (ms): 571.9431638717651
+ - 99th Percentile (ms): 727.091224193573
+ ===============================
+INFO:     127.0.0.1:46798 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46814 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46530 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46542 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 8
+Prefill node TTFT stats:
+ - Average (ms): 652.9485285282135
+ - Median (ms): 679.8644065856934
+ - 99th Percentile (ms): 727.1083235740662
+ ===============================
+INFO:     127.0.0.1:46798 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46814 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46530 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46542 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 14
+Prefill node TTFT stats:
+ - Average (ms): 665.6213487897601
+ - Median (ms): 681.809663772583
+ - 99th Percentile (ms): 724.5395994186401
+ ===============================
+INFO:     127.0.0.1:41022 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46798 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46814 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46530 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46542 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 19
+Prefill node TTFT stats:
+ - Average (ms): 669.7534636447305
+ - Median (ms): 681.5011501312256
+ - 99th Percentile (ms): 722.3404026031494
+ ===============================
+INFO:     127.0.0.1:46546 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41022 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46798 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46814 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 24
+Prefill node TTFT stats:
+ - Average (ms): 672.8582878907522
+ - Median (ms): 682.3768615722656
+ - 99th Percentile (ms): 720.4889225959778
+ ===============================
+INFO:     127.0.0.1:46530 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46542 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46548 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41022 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46798 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 30
+Prefill node TTFT stats:
+ - Average (ms): 675.2557833989462
+ - Median (ms): 683.051586151123
+ - 99th Percentile (ms): 718.3683729171753
+ ===============================
+INFO:     127.0.0.1:46814 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46530 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46546 - "GET /metrics HTTP/1.1" 404 Not Found
+=============================== 
+Num requests: 32
+Prefill node TTFT stats:
+ - Average (ms): 655.9961810708046
+ - Median (ms): 683.051586151123
+ - 99th Percentile (ms): 717.5484323501587
+ ===============================
+INFO:     127.0.0.1:39836 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34884 - "GET /metrics HTTP/1.1" 404 Not Found
+=============================== 
+Num requests: 33
+Prefill node TTFT stats:
+ - Average (ms): 656.9217551838268
+ - Median (ms): 683.302640914917
+ - 99th Percentile (ms): 717.1384620666504
+ ===============================
+INFO:     127.0.0.1:34884 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34896 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34906 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 39
+Prefill node TTFT stats:
+ - Average (ms): 660.9698197780511
+ - Median (ms): 683.0716133117676
+ - 99th Percentile (ms): 717.1372270584105
+ ===============================
+INFO:     127.0.0.1:34884 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34896 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34906 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 45
+Prefill node TTFT stats:
+ - Average (ms): 663.712649875217
+ - Median (ms): 683.0716133117676
+ - 99th Percentile (ms): 715.0656032562257
+ ===============================
+INFO:     127.0.0.1:53258 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34884 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34896 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34906 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 51
+Prefill node TTFT stats:
+ - Average (ms): 665.8989027434704
+ - Median (ms): 683.0716133117676
+ - 99th Percentile (ms): 712.9939794540405
+ ===============================
+INFO:     127.0.0.1:53250 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34884 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34896 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 56
+Prefill node TTFT stats:
+ - Average (ms): 667.5521646227155
+ - Median (ms): 683.1871271133423
+ - 99th Percentile (ms): 711.2676262855531
+ ===============================
+INFO:     127.0.0.1:34906 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34884 - "POST /v1/completions HTTP/1.1" 200 OK
+=============================== 
+Num requests: 61
+Prefill node TTFT stats:
+ - Average (ms): 668.8776641595559
+ - Median (ms): 683.0716133117676
+ - 99th Percentile (ms): 709.5412731170654
+ ===============================
+INFO:     127.0.0.1:34896 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "GET /metrics HTTP/1.1" 404 Not Found

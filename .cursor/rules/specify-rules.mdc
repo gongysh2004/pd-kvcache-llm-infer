@@ -1,0 +1,35 @@
+---
+description: Project Development Guidelines
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# testvllm Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-04-01
+
+## Active Technologies
+
+- Python 3.11+ (3.12 recommended for LMCache wheel compatibility). + FastAPI, Uvicorn, PyTorch, `transformers`, `tokenizers`, `lmcache` (version pinned after spike), Pydantic v2. (001-two-phase-llm-api)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+cd src [ONLY COMMANDS FOR ACTIVE TECHNOLOGIES][ONLY COMMANDS FOR ACTIVE TECHNOLOGIES] pytest [ONLY COMMANDS FOR ACTIVE TECHNOLOGIES][ONLY COMMANDS FOR ACTIVE TECHNOLOGIES] ruff check .
+
+## Code Style
+
+Python 3.11+ (3.12 recommended for LMCache wheel compatibility).: Follow standard conventions
+
+## Recent Changes
+
+- 001-two-phase-llm-api: Added Python 3.11+ (3.12 recommended for LMCache wheel compatibility). + FastAPI, Uvicorn, PyTorch, `transformers`, `tokenizers`, `lmcache` (version pinned after spike), Pydantic v2.
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
