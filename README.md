@@ -68,10 +68,10 @@ Docker illustration: `examples/docker-compose.demo.yml` (adjust mounts and image
 
 ```
 cd /root/testvllm/src
+ZAI_BEARER_TOKEN='你的BearerToken(optional)' \
 ZAI_PROXY_ENABLED=1 \
 ZAI_SIGNATURE_IMPL=bundle \
 ZAI_X_FE_VERSION=prod-fe-1.1.6 \
-ZAI_BEARER_TOKEN='你的BearerToken(optional)' \
 /root/testvllm/.venv/bin/uvicorn testvllm.main:app --host 0.0.0.0 --port 8000
 
 ```
